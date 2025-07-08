@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Volman</string>
+    <string name="facebook_app_id">1035162234393110</string>
+    <string name="fb_login_protocol_scheme">fb1035162234393110</string>
+    <string name="facebook_client_token">611dc7f2eb847aad65c4dfc076ecb822</string>
+
+
+    
+</resources>
